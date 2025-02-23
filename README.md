@@ -1,14 +1,13 @@
-# CNN From Scratch (NumPy)
-
-This project trains a CNN on EMNIST-style CSV data using a lightweight custom ML stack.
+# About This Project
+This project implements dense layer and a convolutional layer from scratch using only numpy and uses the EMNSIT dataset to train a CNN model for handwritten character reconginition. All the training code can be found in `CNN_EMNIST.ipynb` and the implementiation is in the `layers/` folder.
 
 ## Project Structure
 
 - `CNN_EMNIST.ipynb`: training workflow, dataset paths, DataGenerator, plots, evaluation
 - `layers/`: reusable core ML library code
-	- `activations.py`: `ReLU`, `ReLU_derivative`, `softmax`
-	- `base.py`: abstract `Layer` interface
-	- `dense.py`: Dense layer + forward/backward propagation
+	- `activations.py`: implements `ReLU`, `ReLU_derivative`, `softmax`
+	- `base.py`: abstract class for  `Layer` 
+	- `dense.py`: Dense layer + forward and backward propagation
 	- `flatten.py`: Flatten layer
 	- `convolution.py`: Convolution layer with im2col and backpropagation
 	- `model.py`: Sequential-style model class
